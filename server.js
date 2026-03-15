@@ -248,9 +248,9 @@ async function sendFridayReport() {
 // 8am UK = 7am UTC (winter) / 7am UTC (summer, BST = UTC+1 so 7am UTC = 8am BST)
 // Using 7am UTC to cover both
 
-cron.schedule('0 7 * * 1-5', sendMorningBriefing, { timezone: 'Europe/London' });
-cron.schedule('0 12 * * 1-5', sendMiddayNudge, { timezone: 'Europe/London' });
-cron.schedule('0 16 * * 5', sendFridayReport, { timezone: 'Europe/London' });
+cron.schedule('0 8 * * 1-5', sendMorningBriefing, { timezone: 'America/New_York' });
+cron.schedule('0 12 * * 1-5', sendMiddayNudge, { timezone: 'America/New_York' });
+cron.schedule('0 16 * * 5', sendFridayReport, { timezone: 'America/New_York' });
 
 // ── Start ─────────────────────────────────────────────
 const PORT = process.env.PORT || 3000;
